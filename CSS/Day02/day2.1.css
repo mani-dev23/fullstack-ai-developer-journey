@@ -1,0 +1,38 @@
+#h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    font-weight: 70px;
+    font-style: normal;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 50px;
+    color: brown;
+}
+
+#h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 100px;
+    font-style: normal;
+    text-align: center;
+    text-decoration: overline;
+    text-transform: lowercase;
+    letter-spacing: 1px;
+    line-height: 50px;
+    color: black;
+}
+
+#h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 100px;
+    font-style: normal;
+    text-align: center;
+    text-decoration: none;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    line-height: 50px;
+    color: black;
+}
