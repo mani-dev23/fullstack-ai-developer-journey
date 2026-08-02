@@ -1,0 +1,45 @@
+body{
+    background-color: bisque;
+}
+
+.card1{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 20px;
+    width: 500px;
+    box-shadow:0 0 20px black ;
+}
+.card2{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 20px;
+    width: 500px;
+    box-shadow: 10px 0 20px black;
+}
+.card3{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 30px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 20px;
+    width: 500px;
+    box-shadow: 0 10px 20px black;
+}
+
+button{
+    background-color: white;
+    color: blue;
+    border-radius: 30px;
+}
+
+button:hover{
+    background-color: blue;
+    color: white;
+}

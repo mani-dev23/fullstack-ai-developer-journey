@@ -19,3 +19,23 @@
 - Letter Spacing
 - Line Height
 - About Me Mini Project
+
+## ✅ Day 3 - Borders & Shadows
+
+### Topics Covered
+- Border
+- Border Styles (Solid, Dashed, Dotted, Double)
+- Border Radius
+- Box Shadow
+- Background Repeat
+- Background Position
+- Background Attachment
+- Opacity
+
+### Practice
+- Four Border Styles
+- Three Border Radius Buttons
+- Three Cards with Different Shadows
+
+### Mini Project
+- Profile Card

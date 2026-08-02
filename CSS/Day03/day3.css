@@ -1,0 +1,33 @@
+body{
+    background-image:url("Minato.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.card{
+    width:400px;
+    margin:30px auto;
+    padding:20px;
+
+    background:white;
+
+    border:2px solid gray;
+
+    border-radius:15px;
+
+    box-shadow:0 0 15px gray;
+}
+
+
+.p{
+    border:4px double black;
+    background-color: white;
+    border-radius: 50%;
+    padding: 20px;
+    margin: 30px auto;
+    width: 400px;
+    box-shadow: 10px 10px 15px gray;
+    opacity: 0.5;
+}
