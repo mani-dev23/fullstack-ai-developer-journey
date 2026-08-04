@@ -39,3 +39,30 @@
 
 ### Mini Project
 - Profile Card
+
+
+## ✅ Day 4 - Box Model & Display
+
+### Topics Covered
+- Margin
+- Padding
+- Width
+- Height
+- Display
+  - Block
+  - Inline
+  - Inline-block
+- CSS Box Model
+
+### Practice
+- Three boxes with different Margin & Padding
+- Block vs Inline elements
+- Inline-block Buttons
+
+### Mini Project
+- Product Card
+  - Product Image
+  - Product Name
+  - Price
+  - Description
+  - Buy Now Button

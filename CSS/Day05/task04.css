@@ -1,0 +1,60 @@
+body{
+    background:#f5f5f5;
+    margin:0;
+
+}
+
+nav a{
+    color: white;
+    background: green;
+    padding: 28px;
+    height: 10px;
+    margin: 9px;
+    border-radius: 20px;
+    text-decoration: none;
+    
+}
+
+nav{
+    position: sticky;
+    top: 0;
+}
+
+
+.blog{
+    border: 2px solid black;
+    padding: 20px;
+    margin-top: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+    box-shadow: 0 0 15px gray;
+
+    border-radius: 20px;
+
+}
+
+#content{
+    width: 440px;
+    height: 100px;
+    text-align: justify;
+
+    border: 2px solid;
+    padding: 15px;
+
+    border-radius: 20px;
+    background-color: white;
+
+    overflow: auto;
+}
+
+#subscribe{
+    background: red;
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 30px;
+
+    position: fixed;
+    top: 510px;
+    left: 480px;
+}
