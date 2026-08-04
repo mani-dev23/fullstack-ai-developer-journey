@@ -66,3 +66,32 @@
   - Price
   - Description
   - Buy Now Button
+
+
+  ## ✅ Day 5 - Position & Overflow
+
+### Topics Covered
+- Position
+  - Static
+  - Relative
+  - Absolute
+  - Fixed
+  - Sticky
+- z-index
+- Overflow
+  - visible
+  - hidden
+  - scroll
+  - auto
+
+### Practice
+- Relative, Absolute & Fixed boxes
+- Sticky Navigation Bar
+- Overflow Example
+
+### Mini Project
+- Blog Page
+  - Sticky Navigation
+  - Three Blog Cards
+  - Overflow Article
+  - Fixed Subscribe Butto
