@@ -1,0 +1,16 @@
+.container{
+    display: grid;
+    background-color: bisque;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(2, 100px);
+    padding: 10px;
+    gap: 10px;
+}
+
+.box{
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

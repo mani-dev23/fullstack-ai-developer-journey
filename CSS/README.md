@@ -119,3 +119,27 @@
   - Profile Cards
   - Flexbox Layout
   - Responsive Card Arrangement
+
+
+  ## ✅ Day 7 - CSS Grid
+
+### Topics Covered
+- display: grid
+- grid-template-columns
+- grid-template-rows
+- repeat()
+- fr Unit
+- gap
+
+### Practice
+- Basic Grid Layout
+- Grid using fr Unit
+- Grid Rows & Columns
+
+### Mini Project
+- Product Grid
+  - 6 Product Cards
+  - Product Image
+  - Price
+  - Rating
+  - Buy Now Button
