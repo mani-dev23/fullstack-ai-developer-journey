@@ -1,0 +1,31 @@
+.container{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    margin: 30px;
+    padding: 20px;
+    justify-content: space-evenly;
+    
+}
+
+.box{
+    border: 2px solid black;
+    align-items: center;
+    padding: 20px;
+}
+
+.container1{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    padding: 30px;
+    justify-content: space-evenly;
+    gap: 30px; 
+}
+
+.box1{
+    border: 2px solid black;
+    align-items: center;
+    padding: 20px;
+}

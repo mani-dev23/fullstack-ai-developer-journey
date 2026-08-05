@@ -95,3 +95,27 @@
   - Three Blog Cards
   - Overflow Article
   - Fixed Subscribe Butto
+
+
+## ✅ Day 6 - Flexbox
+
+### Topics Covered
+- display: flex
+- flex-direction
+  - row
+  - column
+- justify-content
+- align-items
+- gap
+- flex-wrap
+
+### Practice
+- Flex Container
+- Row vs Column Layout
+- Flex Wrap Example
+
+### Mini Project
+- Team Members Section
+  - Profile Cards
+  - Flexbox Layout
+  - Responsive Card Arrangement
