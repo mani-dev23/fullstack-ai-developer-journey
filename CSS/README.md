@@ -143,3 +143,26 @@
   - Price
   - Rating
   - Buy Now Button
+
+
+  ## ✅ Day 8 - Responsive Design
+
+### Topics Covered
+- Responsive Design
+- Relative Units (%, rem)
+- max-width
+- Responsive Images
+- Media Queries
+- Mobile-first Concepts
+
+### Practice
+- Responsive Box
+- Responsive Image
+- Media Query Grid
+
+### Mini Project
+- Responsive Product Gallery
+- Grid Layout
+- Mobile View
+- Responsive Images
+- Hover Effects
