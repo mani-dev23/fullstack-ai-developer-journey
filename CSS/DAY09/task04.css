@@ -1,0 +1,78 @@
+body{
+    background-color: aqua;
+}
+
+h1{
+    animation: fade 2s;
+    text-align: center;
+}
+
+img{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.container{
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: chocolate;
+}
+
+.product{
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: azure;
+    animation: fade 2s;
+    transition: 0.3s;
+}
+
+.product:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px black;
+}
+
+img:hover{
+    transform:scale(1.08) ;
+}
+
+@media (max-width:768px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
+
+button{
+    background-color: blue;
+    color: white;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.1);
+    background-color: brown;
+    color: aqua;
+}
+
+
+@keyframes fade{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}

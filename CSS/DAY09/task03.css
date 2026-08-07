@@ -1,0 +1,21 @@
+body{
+    background-color: cornflowerblue;
+}
+
+img{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    animation: effect 5s;
+}
+
+
+@keyframes effect{
+
+    from{
+        transform: rotate(0) scale(0);
+    }
+    to{
+        transform: rotate(360deg) scale(1.1);
+    }
+}
