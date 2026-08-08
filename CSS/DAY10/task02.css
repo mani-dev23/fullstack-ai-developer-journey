@@ -1,0 +1,23 @@
+.box {
+    width: 300px;
+    height: 200px;
+    margin: 20px;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 0 20px gray;
+}
+
+.zero{
+    background: radial-gradient(circle, blue, purple);
+}
+
+.one {
+    background: linear-gradient(to right, blue, purple);
+}
+
+.two {
+    background: linear-gradient(135deg, blue, purple);
+}
