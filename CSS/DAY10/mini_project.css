@@ -1,0 +1,133 @@
+:root{
+    --zoom-up : translate(-10px) scale(1.1);
+}
+
+
+body{
+    background-color: rgba(29, 1, 130, 0.685);
+    background: linear-gradient(to right, white, rgba(29, 1, 130, 0.685));
+    padding: 20px;
+    gap: 20px;
+}
+
+.hero-section{
+    background: linear-gradient(135deg, rgb(33, 6, 132), rgba(154, 177, 190, 0.413)) ;
+    border: 2px solid white;
+    border-radius: 40px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px white;
+}
+
+.hero-section:hover{
+    transform: var(--zoom-up);
+}
+
+.image-section {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px white;
+}
+
+.image-section:hover{
+    transform: var(--zoom-up);
+}
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 0 0 20px white;
+}
+
+.circle1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.about-me{
+    background: linear-gradient(135deg, rgb(33, 6, 132), rgba(154, 177, 190, 0.413)) ;
+    border: 2px solid white;
+    border-radius: 40px;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px white;
+    }
+
+.about-me:hover{
+    transform: var(--zoom-up);
+}
+
+.skills-skills{
+    background: linear-gradient(135deg, rgb(33, 6, 132), rgba(154, 177, 190, 0.413)) ;
+    border: 2px solid white;
+    border-radius: 40px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.skills-skills:hover{
+    transform: var(--zoom-up);
+}
+
+.skills{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 10px;
+    margin: 30px;
+}
+
+.skill-sections{
+    border: 2px solid white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px white;
+}
+
+.skill-sections:hover{
+    transform: var(--zoom-up);
+}
+.contact{
+    background: linear-gradient(135deg, rgb(33, 6, 132), rgba(154, 177, 190, 0.413)) ;
+    border: 2px solid white;
+    border-radius: 40px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 20px white;
+}
+
+.contact:hover{
+    transform: var(--zoom-up);
+}
+
+.skill-sections ul p{
+    border: 2px solid white;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px white;
+}
+
+.skill-sections ul{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 20px;
+}
+
+@media (max-width:768px){
+    .skills{
+        grid-template-columns: 1fr;
+    }
+}
